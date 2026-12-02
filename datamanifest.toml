@@ -603,6 +603,18 @@ uris = [
 # supporting information of the article, as copied in isostasy_data (key
 # isostasy_data_v0_2, Solid Earth section below; see Peltier2018_ice6gd/README.md).
 
+# CLIMBER-2 (Willeit et al., 2019): the Northern Hemisphere ice sheets of SICOPOLIS over the
+# last 3 Myr (sico_NH_H_zs_zb_Willeit_etal_2019.nc, 1.5° x 0.75°, every 1 kyr; extracted by
+# M. Willeit from megarun_ice.nc of the best MEGA simulation) and the time series of the
+# simulation (Willeit_etal_2019.nc: CO2, temperature, sea level, benthic d18O). Provided by
+# M. Willeit (PIK), not public elsewhere: put the two files in the folder (on Levante a copy
+# is in /work/ba1442/data/Willeit2019; see Willeit2019_climber2/README.md).
+
+[willeit2019_climber2]
+doi = "10.1126/sciadv.aav7337"
+skip_download = true
+storage_path = "$datasets_dir/willeit2019_climber2"
+
 # PRISM4 / PlioMIP2 boundary conditions (Dowsett et al., 2016), USGS: enhanced and
 # standard Pliocene, and modern (standard) for anomalies.
 
