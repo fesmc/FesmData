@@ -1,10 +1,10 @@
 # Registry of a released record, written by Publish (see Publish/README.md).
 
 [_RELEASE]
-date = "2026-11-19"
-git_tag = "icehistory-v2.8.0"
+date = "2026-12-02"
+git_tag = "icehistory-v2.9.0"
 store = "https://codebase.helmholtz.cloud/fesmc/fesmdata-products/-/packages?search=Global_IceHistory"
-version = "2.8.0"
+version = "2.9.0"
 
 ["GLOBAL-0.1DEG_IceHistory-Batchelor2019_PaleoMIST_LGC.nc"]
 checksum = "sha256:3ad45aa76f1550cbd860a72a7eceeb7e5f5bd23044628fef10844c8a0feb0921"
@@ -128,6 +128,13 @@ size = 58032911
 storage_path = "$datasets_dir/Global/GLOBAL-0.5DEG/GLOBAL-0.5DEG_IceHistory-PaleoMIST_max.nc"
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-0.5DEG/2.2.0/GLOBAL-0.5DEG_IceHistory-PaleoMIST_max.nc"
 
+["GLOBAL-0.5DEG_IceHistory-Willeit2019.nc"]
+checksum = "sha256:05467e8365a27765db7a99abf31b7d4fd6e3793cd183f80d4e766d44cfa394ec"
+license = "CLIMBER-2/SICOPOLIS output provided by M. Willeit (PIK) for redistribution with attribution: cite Willeit et al. (2019)"
+size = 248836483
+storage_path = "$datasets_dir/Global/GLOBAL-0.5DEG/GLOBAL-0.5DEG_IceHistory-Willeit2019.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-0.5DEG/2.9.0/GLOBAL-0.5DEG_IceHistory-Willeit2019.nc"
+
 ["GLOBAL-1DEG_IceHistory-Batchelor2019_PaleoMIST_LGC.nc"]
 checksum = "sha256:67d1287fb0240781c9ded4fe1a1db180d762686b6380247db896df5a4a8b0c84"
 previous_checksums = ["sha256:b7e7b9354eea6548eb906922e62e39a6f516112f748eabcda7466e16f21c18fa", "sha256:b7825850f49aed72a9330281c69754d1082ecb03b3bb7c5530ae8c5ac796a608"]
@@ -205,6 +212,13 @@ previous_checksums = ["sha256:32d00016000aebfba6ae24fcc5bb00d3e7a2fb97a6d19754b3
 size = 15153889
 storage_path = "$datasets_dir/Global/GLOBAL-1DEG/GLOBAL-1DEG_IceHistory-PaleoMIST_max.nc"
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-1DEG/2.2.0/GLOBAL-1DEG_IceHistory-PaleoMIST_max.nc"
+
+["GLOBAL-1DEG_IceHistory-Willeit2019.nc"]
+checksum = "sha256:c8d24dcdea4c9b57126a23ccbf9962f4f8a922cbaf720244c0c567faa3914574"
+license = "CLIMBER-2/SICOPOLIS output provided by M. Willeit (PIK) for redistribution with attribution: cite Willeit et al. (2019)"
+size = 70430466
+storage_path = "$datasets_dir/Global/GLOBAL-1DEG/GLOBAL-1DEG_IceHistory-Willeit2019.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-1DEG/2.9.0/GLOBAL-1DEG_IceHistory-Willeit2019.nc"
 
 ["GLOBAL-2DEG_IceHistory-Batchelor2019_PaleoMIST_LGC.nc"]
 checksum = "sha256:cb652a8a124b46cdfc41840d75e83d99b7463b28b8707321d954c73132316436"
@@ -284,6 +298,13 @@ size = 3989693
 storage_path = "$datasets_dir/Global/GLOBAL-2DEG/GLOBAL-2DEG_IceHistory-PaleoMIST_max.nc"
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-2DEG/2.2.0/GLOBAL-2DEG_IceHistory-PaleoMIST_max.nc"
 
+["GLOBAL-2DEG_IceHistory-Willeit2019.nc"]
+checksum = "sha256:f8d6b19f4acbca78e6120bdfda2f712319132807bcc30b72841fb4ca70bb9865"
+license = "CLIMBER-2/SICOPOLIS output provided by M. Willeit (PIK) for redistribution with attribution: cite Willeit et al. (2019)"
+size = 22244786
+storage_path = "$datasets_dir/Global/GLOBAL-2DEG/GLOBAL-2DEG_IceHistory-Willeit2019.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-2DEG/2.9.0/GLOBAL-2DEG_IceHistory-Willeit2019.nc"
+
 ["GLOBAL-5DEG_IceHistory-Batchelor2019_PaleoMIST_LGC.nc"]
 checksum = "sha256:51a3012245b4aae06c6d32e847bae708aef7ec8195867dc2fd05a8f3b2836eeb"
 previous_checksums = ["sha256:38ab240ff084dba12068dd5516d9c600109fc8da621da749bcd411ea05935b2d", "sha256:8c8881b55cb79d93c798fb28bba2d5fcb845009256b7cfc63220aca3efecfb3b"]
@@ -361,3 +382,10 @@ previous_checksums = ["sha256:20c58b281f39a0661adc7e28154a5bd911d3b473ada34b3cb3
 size = 703679
 storage_path = "$datasets_dir/Global/GLOBAL-5DEG/GLOBAL-5DEG_IceHistory-PaleoMIST_max.nc"
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-5DEG/2.2.0/GLOBAL-5DEG_IceHistory-PaleoMIST_max.nc"
+
+["GLOBAL-5DEG_IceHistory-Willeit2019.nc"]
+checksum = "sha256:63b02304f26a4ddbdd5f24c14fd96c8e08f695118605ca6afc56176fac5051e6"
+license = "CLIMBER-2/SICOPOLIS output provided by M. Willeit (PIK) for redistribution with attribution: cite Willeit et al. (2019)"
+size = 4972590
+storage_path = "$datasets_dir/Global/GLOBAL-5DEG/GLOBAL-5DEG_IceHistory-Willeit2019.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-5DEG/2.9.0/GLOBAL-5DEG_IceHistory-Willeit2019.nc"

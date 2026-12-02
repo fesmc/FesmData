@@ -1,10 +1,10 @@
 # Registry of a released record, written by Publish (see Publish/README.md).
 
 [_RELEASE]
-date = "2026-11-19"
-git_tag = "icehistory-v2.8.0"
+date = "2026-12-02"
+git_tag = "icehistory-v2.9.0"
 store = "https://codebase.helmholtz.cloud/fesmc/fesmdata-products/-/packages?search=GreenlandPaleo_IceHistory"
-version = "2.8.0"
+version = "2.9.0"
 
 ["GRL-PAL-16KM_IceHistory-Batchelor2019.nc"]
 checksum = "sha256:c58bde83da6f1a30d7e58c2914ab349a01999e34d73018331dd734981de4a452"
@@ -98,6 +98,20 @@ previous_checksums = ["sha256:e42a8d5796ce11d537f9b57121d35fe60f2e732d7d40471abd
 size = 227647
 storage_path = "$datasets_dir/GreenlandPaleo/GRL-PAL-16KM/GRL-PAL-16KM_IceHistory-PaleoMIST_taub.nc"
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/GreenlandPaleo_IceHistory_GRL-PAL-16KM/2.4.1/GRL-PAL-16KM_IceHistory-PaleoMIST_taub.nc"
+
+["GRL-PAL-16KM_IceHistory-Willeit2019.nc"]
+checksum = "sha256:10bab1aee0c4008343f1929489ff086dc796dad9654b2d9805e505ced66123b0"
+license = "CLIMBER-2/SICOPOLIS output provided by M. Willeit (PIK) for redistribution with attribution: cite Willeit et al. (2019)"
+size = 169687136
+storage_path = "$datasets_dir/GreenlandPaleo/GRL-PAL-16KM/GRL-PAL-16KM_IceHistory-Willeit2019.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/GreenlandPaleo_IceHistory_GRL-PAL-16KM/2.9.0/GRL-PAL-16KM_IceHistory-Willeit2019.nc"
+
+["GRL-PAL-16KM_IceHistory-Willeit2019_topo.nc"]
+checksum = "sha256:84dc47f4022b8f891b9f303379b38c2bd72c5610fd69f17b7391190fec6b8c41"
+license = "CLIMBER-2/SICOPOLIS output provided by M. Willeit (PIK) for redistribution with attribution: cite Willeit et al. (2019)"
+size = 319280242
+storage_path = "$datasets_dir/GreenlandPaleo/GRL-PAL-16KM/GRL-PAL-16KM_IceHistory-Willeit2019_topo.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/GreenlandPaleo_IceHistory_GRL-PAL-16KM/2.9.0/GRL-PAL-16KM_IceHistory-Willeit2019_topo.nc"
 
 ["GRL-PAL-1KM_IceHistory-PaleoGrIS.nc"]
 checksum = "sha256:db551215afb6bf9d971d35c6800bf7014fd9d5051f529f32050fc6e01b7a08dc"
@@ -212,6 +226,20 @@ previous_checksums = ["sha256:4561d4d054d6474c7b6e1e67e7887db1d788377112b2b645a6
 size = 207808
 storage_path = "$datasets_dir/GreenlandPaleo/GRL-PAL-32KM/GRL-PAL-32KM_IceHistory-PaleoMIST_taub.nc"
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/GreenlandPaleo_IceHistory_GRL-PAL-32KM/2.4.1/GRL-PAL-32KM_IceHistory-PaleoMIST_taub.nc"
+
+["GRL-PAL-32KM_IceHistory-Willeit2019.nc"]
+checksum = "sha256:1d266649bb9aa82d261c211ac261a17dd9ec4b221f3837a8a070724b8b78fc80"
+license = "CLIMBER-2/SICOPOLIS output provided by M. Willeit (PIK) for redistribution with attribution: cite Willeit et al. (2019)"
+size = 46977127
+storage_path = "$datasets_dir/GreenlandPaleo/GRL-PAL-32KM/GRL-PAL-32KM_IceHistory-Willeit2019.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/GreenlandPaleo_IceHistory_GRL-PAL-32KM/2.9.0/GRL-PAL-32KM_IceHistory-Willeit2019.nc"
+
+["GRL-PAL-32KM_IceHistory-Willeit2019_topo.nc"]
+checksum = "sha256:17f6c4c700bd034b893e55a3ee9275c0108d778dced3bcd2a59ae9f8f48196f5"
+license = "CLIMBER-2/SICOPOLIS output provided by M. Willeit (PIK) for redistribution with attribution: cite Willeit et al. (2019)"
+size = 86409109
+storage_path = "$datasets_dir/GreenlandPaleo/GRL-PAL-32KM/GRL-PAL-32KM_IceHistory-Willeit2019_topo.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/GreenlandPaleo_IceHistory_GRL-PAL-32KM/2.9.0/GRL-PAL-32KM_IceHistory-Willeit2019_topo.nc"
 
 ["GRL-PAL-4KM_IceHistory-Batchelor2019.nc"]
 checksum = "sha256:5f501df281eccf8f9e25986472de5d7947b011bd0c2c794cb6de70060046a6c1"
