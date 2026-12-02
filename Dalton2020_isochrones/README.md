@@ -14,9 +14,7 @@ Ice Sheet Complex, Quat. Sci. Rev., 234, 106223, 2020,
 
 The shapefiles are supplementary data of the article on ScienceDirect (Elsevier), with no
 licence stated (the accepted manuscript is in the Exeter repository under CC BY-NC-ND
-4.0). The product is made but not released (`release = false` in
-`IceHistory/remap.toml`) until the redistribution of derived products is settled with the
-authors. The calendar-year successor, NADI-1 (Dalton et al., 2023, Quat. Sci. Rev., 321,
+4.0). The rasterized product is released with attribution: cite Dalton et al. (2020). The calendar-year successor, NADI-1 (Dalton et al., 2023, Quat. Sci. Rev., 321,
 108345; [doi:10.5281/zenodo.8161764](https://doi.org/10.5281/zenodo.8161764), CC BY 4.0,
 25-1 ka every 500 years with minimum, optimal and maximum margins), has an open licence.
 
