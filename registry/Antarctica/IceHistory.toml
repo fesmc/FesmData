@@ -1,10 +1,10 @@
 # Registry of a released record, written by Publish (see Publish/README.md).
 
 [_RELEASE]
-date = "2026-12-02"
-git_tag = "icehistory-v2.9.0"
+date = "2026-12-03"
+git_tag = "icehistory-v2.10.0"
 store = "https://codebase.helmholtz.cloud/fesmc/fesmdata-products/-/packages?search=Antarctica_IceHistory"
-version = "2.9.0"
+version = "2.10.0"
 
 ["ANT-16KM_IceHistory-GLAC1D.nc"]
 checksum = "sha256:45e2edebd1f1175ec1bb5cc70607add36d670593d2430d82ae69845d09177ce8"
@@ -50,11 +50,12 @@ storage_path = "$datasets_dir/Antarctica/ANT-16KM/ANT-16KM_IceHistory-ICE5G.nc"
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Antarctica_IceHistory_ANT-16KM/2.2.0/ANT-16KM_IceHistory-ICE5G.nc"
 
 ["ANT-16KM_IceHistory-ICE6G_C.nc"]
-checksum = "sha256:ee7ff0d0999eb361b481c317a4e49cc081122e54dd72aa26bcc83bbeb465ad3f"
-previous_checksums = ["sha256:b15e9a8d55ec7108a01e8648a58120c1ce7572871c28e9775208901fbd81914f", "sha256:b53ee637d75a6da49cd2fd5ae2f8ba3d4bcc2c60e1e2e0cd15e455c1fad98599"]
-size = 53018327
+checksum = "sha256:d3a9fe88c37d4653927b774943a87395113d7b86db00296be57c14e2008bfb96"
+license = "No licence stated by the provider (W. R. Peltier, University of Toronto, https://www.atmosp.physics.utoronto.ca/~peltier/data.php); users are asked to cite Peltier et al. (2015) and Argus et al. (2014)"
+previous_checksums = ["sha256:b15e9a8d55ec7108a01e8648a58120c1ce7572871c28e9775208901fbd81914f", "sha256:b53ee637d75a6da49cd2fd5ae2f8ba3d4bcc2c60e1e2e0cd15e455c1fad98599", "sha256:ee7ff0d0999eb361b481c317a4e49cc081122e54dd72aa26bcc83bbeb465ad3f"]
+size = 69466930
 storage_path = "$datasets_dir/Antarctica/ANT-16KM/ANT-16KM_IceHistory-ICE6G_C.nc"
-uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Antarctica_IceHistory_ANT-16KM/2.2.0/ANT-16KM_IceHistory-ICE6G_C.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Antarctica_IceHistory_ANT-16KM/2.10.0/ANT-16KM_IceHistory-ICE6G_C.nc"
 
 ["ANT-16KM_IceHistory-ICE6G_D.nc"]
 checksum = "sha256:22cc4b5e8f90ee639bd67f500e9760c47be9a7afcc3876717eab1dca84c2bca6"
@@ -136,11 +137,12 @@ storage_path = "$datasets_dir/Antarctica/ANT-32KM/ANT-32KM_IceHistory-ICE5G.nc"
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Antarctica_IceHistory_ANT-32KM/2.2.0/ANT-32KM_IceHistory-ICE5G.nc"
 
 ["ANT-32KM_IceHistory-ICE6G_C.nc"]
-checksum = "sha256:a04befa863b58c725a1f238eb5b4d0545f0acc761192870c3db900768bc2c93d"
-previous_checksums = ["sha256:ccd5b0b121c2e51f4dd546ef95551032f67ac77a9e3cff1f87b9a0610bcd3dd4", "sha256:76684439e00896546ce39554ebed4c5361d5261215b6305997fdd99812addd21"]
-size = 11598636
+checksum = "sha256:f36fe7bf0ff671a21c38960fad2bd6991310cab9156c43f326a91e1e141a6a58"
+license = "No licence stated by the provider (W. R. Peltier, University of Toronto, https://www.atmosp.physics.utoronto.ca/~peltier/data.php); users are asked to cite Peltier et al. (2015) and Argus et al. (2014)"
+previous_checksums = ["sha256:ccd5b0b121c2e51f4dd546ef95551032f67ac77a9e3cff1f87b9a0610bcd3dd4", "sha256:76684439e00896546ce39554ebed4c5361d5261215b6305997fdd99812addd21", "sha256:a04befa863b58c725a1f238eb5b4d0545f0acc761192870c3db900768bc2c93d"]
+size = 15515368
 storage_path = "$datasets_dir/Antarctica/ANT-32KM/ANT-32KM_IceHistory-ICE6G_C.nc"
-uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Antarctica_IceHistory_ANT-32KM/2.2.0/ANT-32KM_IceHistory-ICE6G_C.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Antarctica_IceHistory_ANT-32KM/2.10.0/ANT-32KM_IceHistory-ICE6G_C.nc"
 
 ["ANT-32KM_IceHistory-ICE6G_D.nc"]
 checksum = "sha256:1c420c6496f6b22bda84215860dfc918685b750c68474d05ce849c5c588fe4ab"

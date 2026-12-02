@@ -1,10 +1,10 @@
 # Registry of a released record, written by Publish (see Publish/README.md).
 
 [_RELEASE]
-date = "2026-12-02"
-git_tag = "icehistory-v2.9.0"
+date = "2026-12-03"
+git_tag = "icehistory-v2.10.0"
 store = "https://codebase.helmholtz.cloud/fesmc/fesmdata-products/-/packages?search=GreenlandPaleo_IceHistory"
-version = "2.9.0"
+version = "2.10.0"
 
 ["GRL-PAL-16KM_IceHistory-Batchelor2019.nc"]
 checksum = "sha256:c58bde83da6f1a30d7e58c2914ab349a01999e34d73018331dd734981de4a452"
@@ -57,11 +57,12 @@ storage_path = "$datasets_dir/GreenlandPaleo/GRL-PAL-16KM/GRL-PAL-16KM_IceHistor
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/GreenlandPaleo_IceHistory_GRL-PAL-16KM/2.2.0/GRL-PAL-16KM_IceHistory-ICE5G.nc"
 
 ["GRL-PAL-16KM_IceHistory-ICE6G_C.nc"]
-checksum = "sha256:2651c095c79c75d67a21e2d1cdad59138958578f57b89718edd4beaf884f9f3d"
-previous_checksums = ["sha256:ce36e3ef08794d11f075049ab063b34525f95302d698c249b2640bac310fd4ab", "sha256:dbc55e3b1f62c812eb637ed729d4bbe8eb10c4275a4c8a073c66204772c6e9d5"]
-size = 12582478
+checksum = "sha256:3559044f42bb7c0127c4fdade16e0579e3e102b1acd90e9252febd9ffbb3d424"
+license = "No licence stated by the provider (W. R. Peltier, University of Toronto, https://www.atmosp.physics.utoronto.ca/~peltier/data.php); users are asked to cite Peltier et al. (2015) and Argus et al. (2014)"
+previous_checksums = ["sha256:ce36e3ef08794d11f075049ab063b34525f95302d698c249b2640bac310fd4ab", "sha256:dbc55e3b1f62c812eb637ed729d4bbe8eb10c4275a4c8a073c66204772c6e9d5", "sha256:2651c095c79c75d67a21e2d1cdad59138958578f57b89718edd4beaf884f9f3d"]
+size = 15595593
 storage_path = "$datasets_dir/GreenlandPaleo/GRL-PAL-16KM/GRL-PAL-16KM_IceHistory-ICE6G_C.nc"
-uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/GreenlandPaleo_IceHistory_GRL-PAL-16KM/2.2.0/GRL-PAL-16KM_IceHistory-ICE6G_C.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/GreenlandPaleo_IceHistory_GRL-PAL-16KM/2.10.0/GRL-PAL-16KM_IceHistory-ICE6G_C.nc"
 
 ["GRL-PAL-16KM_IceHistory-PRISM4.nc"]
 checksum = "sha256:17f8d8403b973f09b977faf5795b1f3aed2f52474c6ec0ad834771da7f5adfb8"
@@ -185,11 +186,12 @@ storage_path = "$datasets_dir/GreenlandPaleo/GRL-PAL-32KM/GRL-PAL-32KM_IceHistor
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/GreenlandPaleo_IceHistory_GRL-PAL-32KM/2.2.0/GRL-PAL-32KM_IceHistory-ICE5G.nc"
 
 ["GRL-PAL-32KM_IceHistory-ICE6G_C.nc"]
-checksum = "sha256:a028f0afa24c4a519115e59a5af0ea3db5ccf47547e332866e46cecbaed633f2"
-previous_checksums = ["sha256:abfb895c016ff2208cd6bfa22d7302fdcda298fe1ccc761e7035e3399ec5be17", "sha256:a5429cd604002fb5f9669491c6e68dad6284814e2ae31e554495401a6c25cb63"]
-size = 3402711
+checksum = "sha256:e74308bc0a4c4b0e26392f29f21d5c9bdb3d13b5146386a5816d6b917f8213e1"
+license = "No licence stated by the provider (W. R. Peltier, University of Toronto, https://www.atmosp.physics.utoronto.ca/~peltier/data.php); users are asked to cite Peltier et al. (2015) and Argus et al. (2014)"
+previous_checksums = ["sha256:abfb895c016ff2208cd6bfa22d7302fdcda298fe1ccc761e7035e3399ec5be17", "sha256:a5429cd604002fb5f9669491c6e68dad6284814e2ae31e554495401a6c25cb63", "sha256:a028f0afa24c4a519115e59a5af0ea3db5ccf47547e332866e46cecbaed633f2"]
+size = 4180464
 storage_path = "$datasets_dir/GreenlandPaleo/GRL-PAL-32KM/GRL-PAL-32KM_IceHistory-ICE6G_C.nc"
-uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/GreenlandPaleo_IceHistory_GRL-PAL-32KM/2.2.0/GRL-PAL-32KM_IceHistory-ICE6G_C.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/GreenlandPaleo_IceHistory_GRL-PAL-32KM/2.10.0/GRL-PAL-32KM_IceHistory-ICE6G_C.nc"
 
 ["GRL-PAL-32KM_IceHistory-PRISM4.nc"]
 checksum = "sha256:b5d2deff70cd84ee2fe4b7b37d54b2639192340b4b1a9c98175c830ce49e7acc"

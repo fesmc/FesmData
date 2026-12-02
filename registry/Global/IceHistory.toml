@@ -1,10 +1,10 @@
 # Registry of a released record, written by Publish (see Publish/README.md).
 
 [_RELEASE]
-date = "2026-12-02"
-git_tag = "icehistory-v2.9.0"
+date = "2026-12-03"
+git_tag = "icehistory-v2.10.0"
 store = "https://codebase.helmholtz.cloud/fesmc/fesmdata-products/-/packages?search=Global_IceHistory"
-version = "2.9.0"
+version = "2.10.0"
 
 ["GLOBAL-0.1DEG_IceHistory-Batchelor2019_PaleoMIST_LGC.nc"]
 checksum = "sha256:3ad45aa76f1550cbd860a72a7eceeb7e5f5bd23044628fef10844c8a0feb0921"
@@ -101,11 +101,12 @@ storage_path = "$datasets_dir/Global/GLOBAL-0.5DEG/GLOBAL-0.5DEG_IceHistory-ICE5
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-0.5DEG/2.2.0/GLOBAL-0.5DEG_IceHistory-ICE5G.nc"
 
 ["GLOBAL-0.5DEG_IceHistory-ICE6G_C.nc"]
-checksum = "sha256:caba0ee7b214421664c16a9e4848f18067fdcc0aad119d93363216711f175730"
-previous_checksums = ["sha256:b1e26f0c9e22185e362a2ff1baa9a517e4d8256e4a641167df8224abad30b1a1", "sha256:d9aa0a4a8f414dd411dc8bb09ee948145e6bf0d72ce2acc872a53b433a23f778"]
-size = 75377777
+checksum = "sha256:f639baef3596d51adbae00bc618f90fec8c949f3dc6a7df65a57dfe0459d3302"
+license = "No licence stated by the provider (W. R. Peltier, University of Toronto, https://www.atmosp.physics.utoronto.ca/~peltier/data.php); users are asked to cite Peltier et al. (2015) and Argus et al. (2014)"
+previous_checksums = ["sha256:b1e26f0c9e22185e362a2ff1baa9a517e4d8256e4a641167df8224abad30b1a1", "sha256:d9aa0a4a8f414dd411dc8bb09ee948145e6bf0d72ce2acc872a53b433a23f778", "sha256:caba0ee7b214421664c16a9e4848f18067fdcc0aad119d93363216711f175730"]
+size = 102511482
 storage_path = "$datasets_dir/Global/GLOBAL-0.5DEG/GLOBAL-0.5DEG_IceHistory-ICE6G_C.nc"
-uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-0.5DEG/2.2.0/GLOBAL-0.5DEG_IceHistory-ICE6G_C.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-0.5DEG/2.10.0/GLOBAL-0.5DEG_IceHistory-ICE6G_C.nc"
 
 ["GLOBAL-0.5DEG_IceHistory-PRISM4.nc"]
 checksum = "sha256:4a1bd80e84797c9d345a29804dd1f04569ae06ec9330fe362e44c46a5b76cd21"
@@ -186,11 +187,12 @@ storage_path = "$datasets_dir/Global/GLOBAL-1DEG/GLOBAL-1DEG_IceHistory-ICE5G.nc
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-1DEG/2.2.0/GLOBAL-1DEG_IceHistory-ICE5G.nc"
 
 ["GLOBAL-1DEG_IceHistory-ICE6G_C.nc"]
-checksum = "sha256:70bdffebaf099416c04f3d1cc187fe8deec3c2ac2564ef803196f4fc36a7afe2"
-previous_checksums = ["sha256:bb0403b2f5fedbd56a21102b515ebf2704d55290caf04cadad17588888349391", "sha256:1e09d1ba97c576aa206e0cfdc80876ded23b76eda6f1900be660a0175077d406"]
-size = 17652164
+checksum = "sha256:332694ecb0db255d9d6a90d7cf24e423320a351c2a18299ce453fd143187aab8"
+license = "No licence stated by the provider (W. R. Peltier, University of Toronto, https://www.atmosp.physics.utoronto.ca/~peltier/data.php); users are asked to cite Peltier et al. (2015) and Argus et al. (2014)"
+previous_checksums = ["sha256:bb0403b2f5fedbd56a21102b515ebf2704d55290caf04cadad17588888349391", "sha256:1e09d1ba97c576aa206e0cfdc80876ded23b76eda6f1900be660a0175077d406", "sha256:70bdffebaf099416c04f3d1cc187fe8deec3c2ac2564ef803196f4fc36a7afe2"]
+size = 24483951
 storage_path = "$datasets_dir/Global/GLOBAL-1DEG/GLOBAL-1DEG_IceHistory-ICE6G_C.nc"
-uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-1DEG/2.2.0/GLOBAL-1DEG_IceHistory-ICE6G_C.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-1DEG/2.10.0/GLOBAL-1DEG_IceHistory-ICE6G_C.nc"
 
 ["GLOBAL-1DEG_IceHistory-PRISM4.nc"]
 checksum = "sha256:1660e35c0fecd3803593661fdbe9e7d0c4d69fa20d1719d6230e29064e653be8"
@@ -271,11 +273,12 @@ storage_path = "$datasets_dir/Global/GLOBAL-2DEG/GLOBAL-2DEG_IceHistory-ICE5G.nc
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-2DEG/2.2.0/GLOBAL-2DEG_IceHistory-ICE5G.nc"
 
 ["GLOBAL-2DEG_IceHistory-ICE6G_C.nc"]
-checksum = "sha256:91a5a1e03d10fd25fc109941a998d380a266d9b280cf5cd191c0c97c555700d7"
-previous_checksums = ["sha256:9af50781f487508eae5e72a2d31330867acef0657da0da50f72fc397c4bbe247", "sha256:0eed17fcd2838c12ca2d2c6b410a2897a76cde19fc70d97a78c9fee68faaa37e"]
-size = 4946670
+checksum = "sha256:fde610326e6a77f005b37e04649969b234889bca227d252589106fcc326e6150"
+license = "No licence stated by the provider (W. R. Peltier, University of Toronto, https://www.atmosp.physics.utoronto.ca/~peltier/data.php); users are asked to cite Peltier et al. (2015) and Argus et al. (2014)"
+previous_checksums = ["sha256:9af50781f487508eae5e72a2d31330867acef0657da0da50f72fc397c4bbe247", "sha256:0eed17fcd2838c12ca2d2c6b410a2897a76cde19fc70d97a78c9fee68faaa37e", "sha256:91a5a1e03d10fd25fc109941a998d380a266d9b280cf5cd191c0c97c555700d7"]
+size = 6692731
 storage_path = "$datasets_dir/Global/GLOBAL-2DEG/GLOBAL-2DEG_IceHistory-ICE6G_C.nc"
-uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-2DEG/2.2.0/GLOBAL-2DEG_IceHistory-ICE6G_C.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-2DEG/2.10.0/GLOBAL-2DEG_IceHistory-ICE6G_C.nc"
 
 ["GLOBAL-2DEG_IceHistory-PRISM4.nc"]
 checksum = "sha256:5d8b33765ae330a1c0e0d87dba25bc10556393b3affff30d2fe57bbcc62f6f35"
@@ -356,11 +359,12 @@ storage_path = "$datasets_dir/Global/GLOBAL-5DEG/GLOBAL-5DEG_IceHistory-ICE5G.nc
 uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-5DEG/2.2.0/GLOBAL-5DEG_IceHistory-ICE5G.nc"
 
 ["GLOBAL-5DEG_IceHistory-ICE6G_C.nc"]
-checksum = "sha256:a1d6eab9f0f9bca54ba40655dd4d47bf5a4ca650cfbab4275113561f0f4dd6ef"
-previous_checksums = ["sha256:d0eadbbd3a0681be104ae504954a076009b4c8a4d97069bb91ae7f312706ea80", "sha256:510297afb7b1b094a785bdc920ed1422c9c74642211283d8f33fca156f71c2a3"]
-size = 919695
+checksum = "sha256:c36530248cd5bcf526387a2e0a5f987a9cc379789afdd2719f5717d06e42267a"
+license = "No licence stated by the provider (W. R. Peltier, University of Toronto, https://www.atmosp.physics.utoronto.ca/~peltier/data.php); users are asked to cite Peltier et al. (2015) and Argus et al. (2014)"
+previous_checksums = ["sha256:d0eadbbd3a0681be104ae504954a076009b4c8a4d97069bb91ae7f312706ea80", "sha256:510297afb7b1b094a785bdc920ed1422c9c74642211283d8f33fca156f71c2a3", "sha256:a1d6eab9f0f9bca54ba40655dd4d47bf5a4ca650cfbab4275113561f0f4dd6ef"]
+size = 1201578
 storage_path = "$datasets_dir/Global/GLOBAL-5DEG/GLOBAL-5DEG_IceHistory-ICE6G_C.nc"
-uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-5DEG/2.2.0/GLOBAL-5DEG_IceHistory-ICE6G_C.nc"
+uri = "https://codebase.helmholtz.cloud/api/v4/projects/22725/packages/generic/Global_IceHistory_GLOBAL-5DEG/2.10.0/GLOBAL-5DEG_IceHistory-ICE6G_C.nc"
 
 ["GLOBAL-5DEG_IceHistory-PRISM4.nc"]
 checksum = "sha256:30d24bd31023f24acb0a07cee15a84b418468d903cebcd1c6814f67aea7c0e4d"
