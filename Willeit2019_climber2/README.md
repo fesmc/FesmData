@@ -57,7 +57,7 @@ julia -t 8 fesmdata.jl remap IceHistory Willeit2019 Willeit2019_topo
     change.
 - `Willeit2019_CLIMBER2_topo.nc` (product `Willeit2019_topo`): on the SICOPOLIS grid,
   `z_bed` and `z_srf` (m, relative to present-day sea level) and `z_sl` (the sea level of
-  the simulation, `seal`). `z_srf` is the physical surface: `z_bed + H_ice` where the ice
+  the simulation, `seal`, as a field uniform in space). `z_srf` is the physical surface: `z_bed + H_ice` where the ice
   is grounded (`H_ice + min(z_bed - z_sl, 0) rho_sw/rho_i > 0`, rho_i 910, rho_sw
   1028 kg m-3), `z_sl + (1 - rho_i/rho_sw) H_ice` where it floats, `max(z_bed, z_sl)`
   without ice.

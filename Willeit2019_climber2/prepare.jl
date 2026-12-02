@@ -15,7 +15,7 @@
 #   outside the domains of an ice-sheet model.
 # - Willeit2019_CLIMBER2_topo.nc (product IceHistory-Willeit2019_topo): z_bed and z_srf on
 #   the SICOPOLIS grid (21°N to 85.5°N), relative to present-day sea level, with the sea
-#   level z_sl of the simulation. z_srf is the physical surface: z_bed + H_ice where the
+#   level z_sl of the simulation (a field, uniform in space). z_srf is the physical surface: z_bed + H_ice where the
 #   ice is grounded, z_sl + (1 - rho_i/rho_sw) H_ice where it floats, z_sl over the ice-free
 #   ocean (the source has bed + H_ice over floating ice and the sea floor over the ocean).
 #
@@ -191,8 +191,14 @@ function write_topo(path, s)
                attrib=["units" => "m", "long_name" => "surface elevation relative to present-day sea level",
                        "comment" => "z_bed + H_ice where grounded, z_sl + (1 - rho_i/rho_sw) H_ice where " *
                                     "floating, max(z_bed, z_sl) without ice (rho_i 910, rho_sw 1028)"])
-        defVar(ds, "z_sl", s.z_sl, ("time",);
-               attrib=["units" => "m", "long_name" => "sea level relative to present (CLIMBER-2, seal)"])
+        zsl = similar(s.H)
+        for k in 1:nt
+            zsl[:, :, k] .= s.z_sl[k]
+        end
+        defVar(ds, "z_sl", zsl, ("lon", "lat", "time"); deflatelevel=1, shuffle=true,
+               attrib=["units" => "m", "long_name" => "sea level relative to present (CLIMBER-2, seal)",
+                       "comment" => "uniform in space: a field, so that the bed with it reads as the bed and sea " *
+                                    "level of the ice-sheet models (e.g. kryos' data ice)"])
         set_global!(ds, "Bed and surface of the Northern Hemisphere ice sheets of CLIMBER-2 (SICOPOLIS) over " *
                         "the last 3 Myr (Willeit et al., 2019), the ice of CESM-3Ma",
                     "$SICO (bedrock_elevation, ice_thickness) and the sea level of $SERIES, on the SICOPOLIS grid")

@@ -172,6 +172,6 @@ figure = { variables = ["H_ice"], hide = 0, colormap = "ice", select = { time = 
 [products.Willeit2019_topo]
 source = "Willeit2019_climber2"
 file = "Willeit2019_CLIMBER2_topo.nc"
-variables = ["z_bed", "z_srf"]
+variables = ["z_bed", "z_srf", "z_sl"]
 grids = { GreenlandPaleo = 16, North = 32 }
 figure = { variables = ["z_srf"], select = { time = [140000, 21000, 0] } }
