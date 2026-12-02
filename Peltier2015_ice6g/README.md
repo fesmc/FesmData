@@ -52,6 +52,12 @@ source gives ka) and
 - `dz_topo` (m): topography change from present (`Topo_Diff`);
 - `H_ice` (m): ice thickness (`stgit`);
 - `f_ice`, `f_land` (1): ice and land area fractions (`sftgif`, `sftlf`, converted from
-  %).
+  %);
+- `z_bed` (m): the bed, derived (`shared/icehistory.jl`): the surface minus `H_ice` under
+  grounded ice (where `z_srf` equals `z_topo`), `z_topo` elsewhere (land, the sea floor in
+  the ocean and under ice shelves).
+
+The elevations are relative to the sea level of the time: in the open ocean the bed at
+20 ka is about 115 m above that of 0 ka.
 
 The longitudes (cell centres 0.5:359.5°) are reordered to -179.5:179.5.
