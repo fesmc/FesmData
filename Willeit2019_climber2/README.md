@@ -51,7 +51,8 @@ julia -t 8 fesmdata.jl remap IceHistory Willeit2019 Willeit2019_topo
     and, south of 55°S, its glacial anomaly scaled by the Northern Hemisphere ice volume,
     `H_0 + w (H_20 - H_0)`, with `w = max(dV_NH / dV_NH(20 ka), 0)` (`w_ant`) and `dV_NH`
     the change of the SICOPOLIS grounded ice volume from 0 ka. CLIMBER-2 simulated only the
-    Northern Hemisphere ice; this Antarctica (about 9 m SLE at 20 ka) is a load for
+    Northern Hemisphere ice; this Antarctica (its volume 16 m SLE above the present at
+    20 ka, without the part below flotation removed) is a load for
     solid-Earth models and the ice outside the domains of an ice-sheet model. With it the
     ice volume falls short of the sea level of the simulation, which adds 30 % of the NH
     change.
