@@ -12,7 +12,7 @@ figure = { variables = ["H_ice"], hide = 0, colormap = "ice" }
 [products.ICE6G_C]
 source = "Peltier2015_ice6g"
 file = "Peltier2015_ICE6G_C.nc"
-variables = ["z_topo", "z_srf", "dz_topo", "H_ice", "f_ice", "f_land"]
+variables = ["z_topo", "z_srf", "dz_topo", "H_ice", "f_ice", "f_land", "z_bed"]
 grids = { Antarctica = 16, GreenlandPaleo = 16, North = 16, Global = 50 }
 figure = { variables = ["H_ice"], hide = 0, colormap = "ice" }
 

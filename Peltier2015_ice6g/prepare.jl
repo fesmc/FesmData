@@ -1,7 +1,8 @@
 # Prepare ICE-6G_C (VM5a) (Peltier et al., 2015) for remapping: the 48 time slices 26-0 ka
 # on the 1° grid (one gzipped file each) as one prepared NetCDF file with a time dimension,
 # $FESMDATA_PREPARED/Peltier2015_ice6g/Peltier2015_ICE6G_C.nc, with z_topo, z_srf,
-# dz_topo, H_ice, f_ice and f_land.
+# dz_topo, H_ice, f_ice, f_land and z_bed (derived: the surface minus the ice thickness
+# under grounded ice, z_topo elsewhere).
 #
 # Usage:
 #     julia --project=Peltier2015_ice6g Peltier2015_ice6g/prepare.jl
@@ -12,6 +13,7 @@ using NCDatasets
 
 include(joinpath(@__DIR__, "..", "shared", "provenance.jl"))
 include(joinpath(@__DIR__, "..", "shared", "manifest.jl"))
+include(joinpath(@__DIR__, "..", "shared", "icehistory.jl"))
 
 const KEY = "ice6g_c_vm5a_1deg"
 # The data server does not send its intermediate TLS certificate
@@ -70,6 +72,15 @@ for (k, age) in enumerate(ages)
     end
 end
 
+# The bed (shared/icehistory.jl): grounded ice where the surface is at z_topo, floating
+# where it is above (the sea floor in z_topo)
+data["z_bed"] = bed(data["z_topo"], data["z_srf"], data["f_ice"], data["H_ice"])
+
+# name => (units, long_name) of the fields written
+const OUT = [[name => (units, long_name) for (name, (_, _, units, long_name)) in FIELDS];
+             "z_bed" => ("m", "bed elevation relative to sea level at the time (surface minus ice thickness under " *
+                         "grounded ice, z_topo elsewhere)")]
+
 path = joinpath(prepared_dir("Peltier2015_ice6g"), "Peltier2015_ICE6G_C.nc")
 mkpath(dirname(path))
 rm(path; force=true)
@@ -78,7 +89,7 @@ NCDataset(path, "c") do ds
     defVar(ds, "lat", lat, ("lat",); attrib=["units" => "degrees_north", "standard_name" => "latitude"])
     defVar(ds, "time", 1000 .* ages, ("time",);
            attrib=["units" => "years ago", "long_name" => "time (years before 1950 CE)"])
-    for (name, (_, _, units, long_name)) in FIELDS
+    for (name, (units, long_name)) in OUT
         defVar(ds, name, data[name], ("lon", "lat", "time"); fillvalue=NaN32, deflatelevel=1,
                attrib=["units" => units, "long_name" => long_name])
     end
