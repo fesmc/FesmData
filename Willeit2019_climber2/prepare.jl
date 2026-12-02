@@ -87,7 +87,7 @@ function read_sico()
         t == s.t || error("$SERIES: time axis differs from $SICO")
         Float32.(ds["seal"].var[:])
     end
-    return (; s.g, ages=-s.t, s.H, s.zb, s.zs_src, z_sl)
+    return (; s.g, ages=-s.t .+ 0.0, s.H, s.zb, s.zs_src, z_sl)       # + 0.0: no -0.0
 end
 
 grounded(H, zb, zsl) = H + min(zb - zsl, 0f0) * Float32(RHO_SW / RHO_I) > 0
