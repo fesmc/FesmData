@@ -18,6 +18,7 @@ using NCDatasets
 
 include(joinpath(@__DIR__, "..", "shared", "provenance.jl"))
 include(joinpath(@__DIR__, "..", "shared", "manifest.jl"))
+include(joinpath(@__DIR__, "..", "shared", "icehistory.jl"))
 
 const SOURCE = "Tarasov2012_glac1d"
 # The server of L. Tarasov does not send its intermediate TLS certificate
@@ -176,17 +177,6 @@ function coarsen2(A, lon, lat, lonc, latc)
     return Ac
 end
 
-"""
-    bed(z_topo, z_srf, f_ice, H) -> z_bed
-
-The bed relative to the sea level of the time, on the grid of the PMIP4 topography: under
-grounded ice (`f_ice` > 0 and the surface `z_srf` at `z_topo`), the surface minus the ice
-thickness `H` (HGLOBH averaged onto this grid); elsewhere `z_topo`, which is the land
-surface, the sea floor in the open ocean and the sea floor under floating ice (where
-`z_srf` > `z_topo`).
-"""
-bed(z_topo, z_srf, f_ice, H) = ifelse.((f_ice .> 0) .& (z_srf .== z_topo), z_srf .- H, z_topo)
-
 dir = tarasov_dir()
 for (file, prefix, fields, title, refs, doi) in REGIONAL
     lon, lat, ages, data = read_regional(dir, prefix, fields)
@@ -211,6 +201,7 @@ end
 topo, ice = pmip4
 topo.ages == ice.ages || error("the PMIP4 topography and ice thickness have different time axes")
 field(p, name) = only(A for (n, (A, _, _)) in p.data if n == name)
+# The bed (shared/icehistory.jl) with HGLOBH averaged onto the grid of the topography
 push!(topo.data, "z_bed" => (bed(field(topo, "z_topo"), field(topo, "z_srf"), field(topo, "f_ice"),
                                  coarsen2(field(ice, "H_ice"), ice.lon, ice.lat, topo.lon, topo.lat)),
                              "m", "bed elevation relative to sea level at the time (surface minus ice thickness " *
