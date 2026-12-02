@@ -155,13 +155,16 @@ function write_global(path, g, ages, s, w)
                attrib=["units" => "1", "long_name" => "weight of the Antarctic glacial anomaly",
                        "comment" => "max(dV_NH / dV_NH(20 ka), 0), dV_NH the SICOPOLIS grounded ice volume " *
                                     "change from 0 ka"])
+        (any(isnan, H0) || any(isnan, H20) || any(isnan, f0) || any(isnan, f20)) && error("PaleoMIST: NaN on the grid")
         for k in eachindex(ages)
             Hn, _ = remap(m, s.H[:, :, k])
             fn, _ = remap(m, Float32.(s.H[:, :, k] .> 0))
             wk = Float32(w[k])
-            vH[:, :, k] = cov .* Hn .+ (1 .- cov) .* max.(H0 .+ wk .* dH, 0f0)
-            vf[:, :, k] = cov .* fn .+ (1 .- cov) .* clamp.(f0 .+ wk .* df, 0f0, 1f0)
+            # outside the band remap gives NaN with cov = 0
+            vH[:, :, k] = ifelse.(cov .> 0, cov .* Hn, 0f0) .+ (1 .- cov) .* max.(H0 .+ wk .* dH, 0f0)
+            vf[:, :, k] = ifelse.(cov .> 0, cov .* fn, 0f0) .+ (1 .- cov) .* clamp.(f0 .+ wk .* df, 0f0, 1f0)
         end
+        any(isnan, vH.var[:, :, :]) && error("NaN in H_ice")
         set_global!(ds, "Northern Hemisphere ice sheets of CLIMBER-2 (SICOPOLIS) over the last 3 Myr " *
                         "(Willeit et al., 2019), the ice of CESM-3Ma; elsewhere PaleoMIST 1.0 at present " *
                         "with its Antarctic glacial anomaly scaled by the NH ice volume",
